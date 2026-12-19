@@ -1,4 +1,15 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Emberline — Canyon Firebomber: you pilot a water-bomber over a dry canyon,
+// skimming the river to fill the tank, then climbing back over the ridges to
+// drop that water on wildfires before they reach the town of Cinder Flats.
+// Every run is a race between wind, fuel, and a fire line that keeps moving.
+//
+// The playable game lives as static files under game/; screenshots/ holds
+// captures of it in flight. Running this entrypoint assembles dossier.json
+// through the vendored library in vendor/, describing the game for judging.
+// Serve this directory with node serve.ts to play it in a browser, and build
+// the dossier by pointing MAKEFUN_OUTPUT_DIR at a folder and running main.ts.
+// What follows is the starter layout note this entry was built on: the game
+// is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
